@@ -141,5 +141,4 @@ void PrintDermawan(Dermawan D);
    {Proses: Menampilkan seluruh elemen ListDermawan L dalam format tabel} */
 void PrintListDermawan(ListDermawan L);
 
-/* 
 #endif
